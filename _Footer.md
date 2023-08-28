@@ -1,1 +1,1 @@
-![image](https://github.com/elisaltos/Mis-redes-sociales-/assets/143363614/bafd5cbc-200d-408e-af9c-c04b40216135)
+![image](https://github.com/elisaltos/Mis-redes-sociales-/assets/143363614/79e6df73-a2b7-46a8-b0cf-3794892e074e)
